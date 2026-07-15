@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridgeMate — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.6; color: #1a202c; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.6em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+  th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f7fafc; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111827; color: #e5e7eb; }
+    th { background: #1f2937; } th, td { border-color: #374151; }
+  }
+</style>
+</head>
+<body>
+<h1>FridgeMate Privacy Policy</h1>
+<p><em>Last updated: July 15, 2026</em></p>
+
+<p>FridgeMate ("the app", "we") helps you track the food in your fridge, get
+expiry reminders, and reduce food waste. This policy explains what data the app
+collects, how it is used, and the choices you have.</p>
+
+<h2>1. Data we collect</h2>
+<table>
+  <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
+  <tr><td>Account info (email address, or Google/Apple sign-in identifier)</td>
+      <td>Creating and securing your account</td><td>Supabase (our database and authentication provider)</td></tr>
+  <tr><td>Your fridge data (item names, quantities, categories, expiry dates, optional prices)</td>
+      <td>The core function of the app: inventory, reminders, reports</td><td>Supabase</td></tr>
+  <tr><td>Photos you take of groceries or receipts</td>
+      <td>Identifying items so they can be added automatically</td>
+      <td>Sent to OpenAI's API for one-time processing via our server. Photos are not stored by us after processing; OpenAI's API does not use this data to train its models.</td></tr>
+  <tr><td>Voice input (transcribed on your device; the resulting text is processed)</td>
+      <td>Adding items by voice</td><td>Transcript text sent to OpenAI's API via our server for parsing</td></tr>
+  <tr><td>Push notification token</td>
+      <td>Delivering expiry reminders</td><td>Firebase Cloud Messaging (Google)</td></tr>
+  <tr><td>Purchase and subscription status</td>
+      <td>Unlocking premium features</td><td>RevenueCat and Apple. We never see your payment details.</td></tr>
+  <tr><td>Anonymous usage analytics and crash reports</td>
+      <td>Fixing bugs and improving the app</td><td>Firebase Analytics / Crashlytics (Google)</td></tr>
+</table>
+
+<h2>2. What we do NOT do</h2>
+<ul>
+  <li>We do not sell your data.</li>
+  <li>We do not show third-party ads or share data with ad networks.</li>
+  <li>We do not use your photos, voice input, or fridge data to train AI models.</li>
+  <li>We do not collect your precise location.</li>
+</ul>
+
+<h2>3. Third-party processors</h2>
+<p>The app relies on the following services, which process data on our behalf
+under their own privacy terms:</p>
+<ul>
+  <li><strong>Supabase</strong> — database, authentication, and serverless functions (<a href="https://supabase.com/privacy">privacy policy</a>)</li>
+  <li><strong>OpenAI</strong> — AI processing of photos, receipts, and voice-input text (<a href="https://openai.com/policies/privacy-policy">privacy policy</a>)</li>
+  <li><strong>Google Firebase</strong> — push notifications, analytics, crash reporting (<a href="https://firebase.google.com/support/privacy">privacy policy</a>)</li>
+  <li><strong>RevenueCat</strong> — in-app subscription management (<a href="https://www.revenuecat.com/privacy">privacy policy</a>)</li>
+</ul>
+<p>Data may be processed on servers located outside your country of residence
+(including the United States).</p>
+
+<h2>4. Data retention and deletion</h2>
+<p>Your data is kept while your account is active. You can permanently delete
+your account and all associated data at any time in the app:
+<strong>Settings → Delete account</strong>. Deletion is immediate and
+irreversible — fridge items, reports, badges, and subscription records are all
+removed from our database. Anonymized analytics already collected cannot be
+linked back to you.</p>
+
+<h2>5. Children</h2>
+<p>FridgeMate is not directed at children under 13, and we do not knowingly
+collect data from them.</p>
+
+<h2>6. Changes</h2>
+<p>If this policy changes materially, we will update this page and note the new
+effective date above.</p>
+
+<h2>7. Contact</h2>
+<p>Questions or requests: <a href="mailto:hun935701@gmail.com">hun935701@gmail.com</a></p>
+</body>
+</html>
